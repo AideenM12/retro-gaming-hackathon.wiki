@@ -1,5 +1,7 @@
 Welcome to the retro-gaming-hackathon wiki!
 
+Our project has a couple of things involved that make it a game 🎮😉, all of which we aren't going to divulge here 😋 
+
 Our team is made up of incredible, eccentric, fantastic people 🤪 Links below to each of their Github accounts!
 
 * [Aideen](https://github.com/AideenM12) 🎇
