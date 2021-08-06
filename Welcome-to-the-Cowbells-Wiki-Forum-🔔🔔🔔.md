@@ -2,12 +2,12 @@ Welcome to the retro-gaming-hackathon wiki!
 
 Our team is made up of incredible, eccentric, fantastic people 🤪 Links below to each of their Github accounts!
 
-[Aideen](https://github.com/AideenM12) 🎇
-[Andy](https://github.com/andywales83) 🎸
-[Charlie](https://github.com/charliehawley) 🤠
-[Craig](https://github.com/CraigThomasson) 🧔
-[Gemma](https://github.com/85GLC85) 💎
-[Anthony](https://github.com/auxfuse) 🟠
+* [Aideen](https://github.com/AideenM12) 🎇
+* [Andy](https://github.com/andywales83) 🎸
+* [Charlie](https://github.com/charliehawley) 🤠
+* [Craig](https://github.com/CraigThomasson) 🧔
+* [Gemma](https://github.com/85GLC85) 💎
+* [Anthony](https://github.com/auxfuse) 🟠
 
 Below you will find links to helpful Wiki posts 😉 📖 
 
