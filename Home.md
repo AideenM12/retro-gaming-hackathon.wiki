@@ -14,3 +14,4 @@ Our team is made up of incredible, eccentric, fantastic people 🤪 Links below 
 Below you will find links to helpful Wiki posts 😉 📖 
 
 * [Working with Remote Upstreams & Branches](https://github.com/AideenM12/retro-gaming-hackathon/wiki/Working-with-Upstream-Remotes-&-Branches-%F0%9F%8D%B4----%F0%9F%8C%B4----%F0%9F%8D%B4)
+* [Creating a Pull Request](https://github.com/AideenM12/retro-gaming-hackathon/wiki/%E2%AC%87%EF%B8%8F-Creating-a-Pull-Request-%E2%AC%87%EF%B8%8F)
