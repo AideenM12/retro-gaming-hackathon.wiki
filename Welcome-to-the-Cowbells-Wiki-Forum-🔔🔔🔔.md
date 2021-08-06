@@ -1,4 +1,4 @@
-Welcome to the retro-gaming-hackathon wiki!
+Welcome to the Cowbells wiki forum! 🔔 
 
 Our project has a couple of things involved that make it a game 🎮😉, all of which we aren't going to divulge here 😋 
 
