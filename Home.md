@@ -8,7 +8,6 @@ Our team is made up of incredible, eccentric, fantastic people 🤪 Links below 
 * [Andy](https://github.com/andywales83) 🎸
 * [Charlie](https://github.com/charliehawley) 🤠
 * [Craig](https://github.com/CraigThomasson) 🧔
-* [Gemma](https://github.com/85GLC85) 💎
 * [Anthony](https://github.com/auxfuse) 🟠
 
     * Facilitated by the legend himself, [Kevin](https://github.com/kevin-ci) 👨‍💻
